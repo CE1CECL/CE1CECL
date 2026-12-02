@@ -11,7 +11,7 @@ net start audiosrv
 start " " /B C:\CE1CECL\CE1CECL-CE1CECL\tvnserver.exe
 start " " /B C:\CE1CECL\CE1CECL-CE1CECL\ngrok.exe tcp 3389
 
-SET VS=1
+SET VS=0
 
 IF "%VS%" == "1" (
 
