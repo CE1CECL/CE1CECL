@@ -1,0 +1,13 @@
+name: Ubuntu
+
+on: workflow_dispatch
+
+jobs:
+  ubuntu:
+
+    runs-on: ubuntu-latest
+    timeout-minutes: 9999
+
+    steps:
+    - name: file
+      run: file /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
